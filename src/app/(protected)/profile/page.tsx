@@ -132,7 +132,7 @@ export default function ProfilePage() {
                     <Avatar size={80} alt={userName} src={userAvatar} suppressHydrationWarning />
                     </div>
                     <h2 className="text-xl font-bold text-gray-800">{userName}</h2>
-                    <p className="text-gray-600">{userEmail}</p>
+                    <p className="te    xt-gray-600">{userEmail}</p>
                 </div>
 
                 <div className="p-8">
