@@ -1,0 +1,24 @@
+{
+  "name": "Personal Finance Tracker",
+  "short_name": "FinTracker",
+  "description": "Aplikasi pencatat keuangan pribadi cerdas dengan OCR scan struk.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#FEFAE0",
+  "theme_color": "#A9B388",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
