@@ -1,56 +1,69 @@
-# 📊 Personal Finance Tracker - Smart & Offline-Ready
+# 📊 Personal Finance Tracker - Full-Stack Solution
 
-![Next.js](https://img.shields.io/badge/Next.js-16+-black?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-20+-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<!-- Frontend -->
+![Next.js](https://img.shields.io/badge/Next.js-16+-black?style=for-the-badge&logo=next.js) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+<!-- Backend & Language -->
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+<!-- Database & Cloud -->
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+
+<!-- Features -->
 ![PWA](https://img.shields.io/badge/PWA-Ready-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-Sebuah aplikasi manajemen keuangan pribadi modern yang dirancang dengan performa tinggi dan fokus pada *User Experience*. Aplikasi ini mendemonstrasikan implementasi fitur *Full-Stack* di sisi klien (*Client-Side Architecture*) yang dilengkapi dengan kecerdasan buatan untuk pemindaian struk, fungsionalitas *Progressive Web App* (PWA), serta visualisasi data yang interaktif.
+Aplikasi manajemen keuangan pribadi full-stack yang dikembangkan untuk memberikan solusi pemantauan arus kas yang presisi, aman, dan dapat diakses dari mana saja. Proyek ini mendemonstrasikan integrasi antara Frontend modern dengan arsitektur Backend yang tangguh dan penyimpanan data berbasis cloud.
 
-🌐 **Live Demo:** [Masukkan Link Vercel Anda di Sini Nanti]
+🌐 **Live Demo:**  https://fintracker-v1.vercel.app 
 
 ---
 
 ## ✨ Fitur Unggulan (Core Features)
 
-- 📸 **Smart Receipt Scanner (OCR):** Memanfaatkan `tesseract.js` yang digabungkan dengan algoritma *Image Preprocessing* (Canvas API) khusus untuk membaca teks struk belanja secara otomatis dan akurat langsung dari *browser* tanpa memerlukan *backend* eksternal.
+- 🔐 **Full-Stack Authentication:** Implementasi sistem otentikasi aman menggunakan **JWT (JSON Web Tokens)** dan sistem "Remember Me" berbasis hashed tokens dan cookies.
 
-- 📱 **Progressive Web App (PWA):** Dapat diinstal secara *native* di perangkat *mobile* (Android/iOS) maupun *desktop* (Windows/Mac), lengkap dengan dukungan *Offline Mode* yang dikelola oleh *Service Workers*.
+- 📸 **AI-Powered Receipt Scanner (OCR):** Fitur pemindai struk berbasis kecerdasan buatan (Tesseract.js) yang memproses gambar secara langsung di sisi klien untuk ekstraksi data yang cepat.
 
-- 📊 **Interactive Dashboard:** Visualisasi arus kas secara *real-time* menggunakan *Pie Chart* dan sistem prediksi keuangan berbasis kalkulasi data historis.
-- 💾 **Persisten & Aman:** Mengamankan privasi pengguna dengan menyimpan seluruh data sensitif finansial di `localStorage` (*Zero-Server Knowledge*).
+- 📊 **Dynamic Dashboard:** Visualisasi arus kas real-time yang terintegrasi dengan database PostgreSQL (via Prisma ORM), memberikan insight keuangan yang akurat.
+
+- 📱 **PWA & Offline Support:** Aplikasi dapat diinstal ke perangkat (mobile/desktop) dan mendukung mode offline menggunakan Service Workers.
+
 - 📥 **Excel Export:** Fungsionalitas konversi data JSON ke *spreadsheet* (`.xlsx`) untuk kebutuhan pelaporan tingkat lanjut.
-- 🛡️ **Authentication Flow:** Simulasi sistem otentikasi dengan proteksi *route* yang ketat antar halaman.
 
-## 🏗️ Arsitektur & Struktur Kode
+- 🛡️ **Data Consistency:** Sinkronisasi data antara client dan server untuk memastikan integritas informasi finansial pengguna di mana pun mereka berada.
 
-Proyek ini dibangun dengan menerapkan prinsip **Atomic Design Methodology** untuk memastikan *Clean Code*, reusabilitas tingkat tinggi, dan skalabilitas jika aplikasi dikembangkan lebih lanjut.
+## 🏗️ Arsitektur Teknologi
 
-```text
-src/
-├── components/
-│   ├── ui/
-│   │   ├── atoms/       # Komponen dasar (Button, Input, Icon, Avatar)
-│   │   ├── molecules/   # Gabungan atom (FormField, ConfirmDialog)
-│   │   └── organisms/   # Fitur kompleks (TransactionTable, ReceiptScanner, AppSidebar)
-├── hooks/             # Custom React Hooks untuk ekstraksi logika bisnis
-├── services/          # Simulasi pemanggilan API / manipulasi LocalStorage
-└── app/               # Next.js App Router (Pages & Layouts)
-```
+Proyek ini dibangun menggunakan pendekatan modular untuk menjaga skalabilitas dan kemudahan maintenance:
 
-## 🛠️ Tech Stack & Libraries
+**Frontend (Next.js)**
 
-- Framework: Next.js (App Router)
+- **Atomic Design Methodology:** Struktur komponen yang terbagi menjadi atoms, molecules, dan organisms untuk efisiensi kode.
 
-- Styling: Tailwind CSS
+- **Responsive Styling:** UI modern dengan Tailwind CSS.
 
-- AI / Machine Learning: Tesseract.js (Client-side OCR)
+**Backend (Express.js)**
 
-- PWA Ecosystem: @ducanh2912/next-pwa
+- **Server-Side API:** RESTful API untuk menangani transaksi, kategori, dan otentikasi.
 
-- UI Feedback: React Hot Toast
+- **ORM:** Prisma untuk manajemen database PostgreSQL yang type-safe.
 
-- Deployment: Vercel
+- **Storage:** Integrasi Cloudinary untuk manajemen aset media.
+
+## 🛠️ Tech Stack & Services
+
+- **Frontend:** Next.js (App Router), Tailwind CSS, React-Hot-Toast
+
+- **Backend:** Express.js, TypeScript, Multer, JWT, Bcrypt
+
+- **Database:** PostgreSQL (Hosted by Neon.tech)
+
+- **Storage:** Cloudinary (Image Assets)
+
+- **Deployment:** Vercel (Frontend), Render (Backend)
 
 ## 🚀 Panduan Instalasi (Getting Started)
 
@@ -58,26 +71,34 @@ Jika Anda ingin menjalankan proyek ini di local environment:
 
 1. Clone repositori ini
 ```bash
-git clone [https://github.com/](https://github.com/)[USERNAME-GITHUB-ANDA]/personal-finance-tracker.git
+git clone https://github.com/erland-wt/finance-tracker-frontend.git
+git clone https://github.com/erland-wt/finance-tracker-backend.git
 ```
 
-2. Masuk ke dalam direktori proyek
+2. Setup Backend
 ```bash
-cd personal-finance-tracker
-```
-
-3. Instal dependensi
-```bash
+cd finance-tracker-backend
 npm install
-```
-
-4. Jalankan server pengembangan
-```bash
+# Buat file .env dan isi dengan DATABASE_URL, JWT_SECRET, dll
+npx prisma db push
 npm run dev
 ```
 
-5. Buka http://localhost:3000 di browser Anda untuk melihat hasil akhirnya.
+3. Setup Frontend
+```bash
+cd finance-tracker-frontend
+npm install
+# Buat file .env dan arahkan BASE_URL ke http://localhost:5000/api/v1
+npm run dev
+```
 
 ---
 
 Didesain dan dikembangkan sebagai bagian dari komitmen untuk terus menciptakan solusi perangkat lunak yang scalable, maintainable, dan bermanfaat bagi pengguna akhir.
+
+---
+Author: **ERLAND WIDYATAMAKA**
+
+LinkedIn: https://www.linkedin.com/in/erland-widyatamaka
+
+Portfolio: https://erland-widyatamaka.vercel.app
