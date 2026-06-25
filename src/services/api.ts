@@ -1,4 +1,4 @@
-const BASE_URL = 'http://localhost:5000/api/v1'
+const BASE_URL = 'https://finance-tracker-api-acye.onrender.com/api/v1'
 
 type ApiErrorResponse = {
   message?: string
